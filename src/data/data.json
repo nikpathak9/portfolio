@@ -62,7 +62,7 @@
   "projects": [
     {
       "title": "Goofy Tube Movies",
-      "image": "https://screenshotapi.net/_next/image?url=https%3A%2F%2Fs3.eu-central-2.wasabisys.com%2Fw.storage.screenshotapi.net%2Fgoofy_tube_netlify_app__d8b55548f373.png&w=3840&q=75",
+      "image": "/goofy-tube-workspace.png",
       "description": "A movie discovery experience with thoughtful browsing, search, watchlists, and a custom player — all powered by the TMDb API.",
       "focus": "Discoverability & playback",
       "role": "Frontend engineering",
@@ -79,13 +79,13 @@
       "tags": ["React", "TypeScript", "Redux", "Tailwind"]
     },
     {
-      "title": "Event Scheduler",
-      "image": "https://screenshotapi.net/_next/image?url=https%3A%2F%2Fs3.eu-central-2.wasabisys.com%2Fw.storage.screenshotapi.net%2Fcalendareventscheduler_netlify_app__ccc83cadded7.png&w=3840&q=75",
-      "description": "A straightforward calendar workflow for creating, editing, and keeping track of events without unnecessary friction.",
-      "focus": "Workflow design",
-      "role": "Frontend engineering",
-      "preview": "https://calendareventscheduler.netlify.app/",
-      "tags": ["Next.js", "Tailwind CSS", "Calendar UI"]
+      "title": "Component Atlas",
+      "image": "/component-atlas-workspace.png",
+      "description": "A browser-based static analysis workspace that maps components, dependencies, execution flow, and diagnostics without running the imported codebase.",
+      "focus": "Developer tooling & static analysis",
+      "role": "Full-stack engineering",
+      "preview": "https://github.com/nikpathak9/Component-Atlas",
+      "tags": ["React", "TypeScript", "AST Analysis", "Firebase"]
     }
   ],
   "experiences": [
