@@ -4,7 +4,7 @@
     "intro": "I design and build clear, high-performing web experiences.",
     "description": "A frontend engineer focused on thoughtful systems, performant interactions, and the small decisions that make digital products feel effortless.",
     "image": "https://iili.io/FQCzTbf.jpg",
-    "resume": "https://drive.google.com/file/d/1ZDTcStsDIUXC5cxTP9ZWBxGUCVSyVikW/view?usp=sharing",
+    "resume": "https://drive.google.com/file/d/17a-0h1zawS0jIk6GL6o8hK4qINTau7F3/view?usp=sharing",
     "links": [
       {
         "label": "GitHub",
@@ -84,7 +84,7 @@
       "description": "A browser-based static analysis workspace that maps components, dependencies, execution flow, and diagnostics without running the imported codebase.",
       "focus": "Developer tooling & static analysis",
       "role": "Full-stack engineering",
-      "preview": "https://github.com/nikpathak9/Component-Atlas",
+      "preview": "https://componentatlascodeflow.netlify.app/",
       "tags": ["React", "TypeScript", "AST Analysis", "Firebase"]
     }
   ],
