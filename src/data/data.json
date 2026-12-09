@@ -108,6 +108,7 @@
       "period": "Oct 2024 — Oct 2025",
       "summary": "Delivered 10+ client projects using modern frontend frameworks, with an emphasis on polish, accessibility, and reliable delivery.",
       "logo": "outlier.png",
+      "technologies": ["React", "Next.js", "TypeScript", "Redux"],
       "initials": "O"
     },
     {
@@ -116,6 +117,7 @@
       "period": "Jan 2022 — Mar 2024",
       "summary": "Built responsive product experiences and improved major user journeys, helping increase engagement while reducing post-release bugs.",
       "logo": "zee.png",
+      "technologies": ["React", "Next.js", "Tailwind CSS", "Redux"],
       "initials": "Z"
     }
   ],
