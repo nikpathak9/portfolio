@@ -2,7 +2,8 @@
   "profile": {
     "name": "Nikhil Pathak",
     "intro": "I design and build clear, high-performing web experiences.",
-    "description": "A frontend engineer focused on thoughtful systems, performant interactions, and the small decisions that make digital products feel effortless.",
+    "headline": ["I build interfaces", "for the way people", "watch, explore", "& interact."],
+    "description": "At Warner Bros. Discovery, I build streaming experiences for HBO Max and Disney+ using SolidJS and LightningJS.",
     "image": "https://iili.io/FQCzTbf.jpg",
     "resume": "https://drive.google.com/file/d/17a-0h1zawS0jIk6GL6o8hK4qINTau7F3/view?usp=sharing",
     "links": [
@@ -40,7 +41,8 @@
   ],
   "skills": [
     {
-      "label": "Frontend",
+      "label": "Frontend development",
+      "description": "From streaming apps to web products, bringing interfaces to life with modern frameworks and typed code.",
       "items": [
         "React",
         "Next.js",
@@ -51,18 +53,29 @@
       ]
     },
     {
-      "label": "UI engineering",
+      "label": "Interface engineering",
+      "description": "Turning layouts into responsive experiences, with thoughtful styling and motion that serves the interaction.",
       "items": ["HTML", "CSS", "Tailwind CSS", "Framer Motion"]
     },
     {
       "label": "State & data",
+      "description": "Connecting interfaces to the data behind them, keeping state predictable and information easy to follow.",
       "items": ["Redux", "REST APIs", "GraphQL"]
     }
   ],
   "projects": [
     {
+      "title": "Spendwise",
+      "image": "/spendwise-landing.png",
+      "description": "A personal expense tracker that turns payment alerts, CSV imports, and manual entries into clear spending insights across bank accounts, UPI, and credit cards, with custom categories and budgets.",
+      "focus": "Expense tracking & spending analytics",
+      "role": "Product development",
+      "preview": "https://spendwisetrak.netlify.app/",
+      "tags": ["Next.js", "React", "TypeScript", "Supabase", "Gmail API"]
+    },
+    {
       "title": "Goofy Tube Movies",
-      "image": "/goofy-tube-workspace.png",
+      "image": "/goofy-tube-landing.png",
       "description": "A movie discovery experience with thoughtful browsing, search, watchlists, and a custom player — all powered by the TMDb API.",
       "focus": "Discoverability & playback",
       "role": "Frontend engineering",
@@ -70,17 +83,8 @@
       "tags": ["React", "Redux", "TMDb API", "Video.js"]
     },
     {
-      "title": "Social Media Sentiment",
-      "image": "https://screenshotapi.net/_next/image?url=https%3A%2F%2Fs3.eu-central-2.wasabisys.com%2Fw.storage.screenshotapi.net%2Fsocialsentiment_netlify_app__9c54d1da3477.png&w=3840&q=75",
-      "description": "A real-time dashboard that makes social sentiment readable through filters, visual summaries, and focused interaction design.",
-      "focus": "Data clarity & interaction",
-      "role": "Frontend engineering",
-      "preview": "https://socialsentiment.netlify.app/",
-      "tags": ["React", "TypeScript", "Redux", "Tailwind"]
-    },
-    {
       "title": "Component Atlas",
-      "image": "/component-atlas-workspace.png",
+      "image": "/component-atlas-landing.png",
       "description": "A browser-based static analysis workspace that maps components, dependencies, execution flow, and diagnostics without running the imported codebase.",
       "focus": "Developer tooling & static analysis",
       "role": "Full-stack engineering",
@@ -95,6 +99,7 @@
       "period": "Nov 2025 — Present",
       "summary": "Building high-performance TV and streaming experiences for HBO Max, Disney+, and other supported apps, primarily using SolidJS and LightningJS.",
       "logo": "wbd.png",
+      "technologies": ["SolidJS", "LightningJS"],
       "initials": "WB"
     },
     {

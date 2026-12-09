@@ -1,65 +1,50 @@
-import { useRef } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, LockKeyhole } from "lucide-react";
 import Reveal from "./Reveal";
 
-function ProjectCard({ project, index }) {
-  const ref = useRef(null);
-
-  /* Pointer-tracked tilt + a spotlight that follows the cursor across the card. */
-  const onMove = (event) => {
-    const el = ref.current;
-    if (!el) return;
-    const b = el.getBoundingClientRect();
-    const px = (event.clientX - b.left) / b.width - 0.5;
-    const py = (event.clientY - b.top) / b.height - 0.5;
-    el.style.transform = `perspective(900px) rotateX(${-py * 6}deg) rotateY(${px * 6}deg) translateY(-6px)`;
-    el.style.setProperty("--spot-x", `${(px + 0.5) * 100}%`);
-    el.style.setProperty("--spot-y", `${(py + 0.5) * 100}%`);
-  };
-
-  const onLeave = () => {
-    const el = ref.current;
-    if (el) el.style.transform = "";
-  };
-
+function ProjectShowcase({ project, index, total }) {
+  const number = String(index + 1).padStart(2, "0");
   return (
-    <Reveal className="project-shell" delay={index * 0.09}>
-      <article
-        ref={ref}
-        className="project"
-        onPointerMove={onMove}
-        onPointerLeave={onLeave}
-      >
-        <span className="project-spot" aria-hidden="true" />
+    <Reveal>
+      <article className={`work-feature ${index % 2 ? "work-feature-reversed" : ""}`}>
         <a
-          className="project-image"
+          className="work-preview"
           href={project.preview}
           target="_blank"
-          rel="noreferrer"
+          rel="noopener noreferrer"
           aria-label={`View ${project.title}`}
         >
-          <img
-            src={project.image}
-            alt={`${project.title} interface`}
-            loading={index === 0 ? "eager" : "lazy"}
-          />
-          <span className="project-open">
-            Open live build <ArrowUpRight size={13} />
-          </span>
+          <div className="work-browser">
+            <div className="work-browser-bar" aria-hidden="true">
+              <span className="work-browser-dots"><i /><i /><i /></span>
+              <span className="work-browser-address"><LockKeyhole size={10} /><span>{new URL(project.preview).hostname}</span></span>
+              <ArrowUpRight className="work-browser-open" size={13} />
+            </div>
+            <img
+              src={project.image}
+              alt={`${project.title} website preview`}
+              loading={index === 0 ? "eager" : "lazy"}
+              decoding="async"
+              width="1280"
+              height="720"
+            />
+          </div>
         </a>
-        <div className="project-details">
-          <p className="project-number">0{index + 1}</p>
+        <div className="work-story">
+          <p className="work-index"><span>{number}</span> / {String(total).padStart(2, "0")}</p>
+          <p className="work-focus">{project.focus}</p>
           <h3>{project.title}</h3>
-          <p className="project-description">{project.description}</p>
-          <p className="project-meta">{project.tags.slice(0, 2).join(" · ")}</p>
+          <p className="work-description">{project.description}</p>
+          <ul className="work-tags" aria-label={`${project.title} technologies and features`}>
+            {project.tags.map((tag) => <li key={tag}>{tag}</li>)}
+          </ul>
           <a
-            className="project-link"
+            className="work-link"
             href={project.preview}
             target="_blank"
-            rel="noreferrer"
-            aria-label={`Open ${project.title}`}
+            rel="noopener noreferrer"
+            aria-label={`Explore ${project.title}`}
           >
-            <ArrowUpRight size={14} />
+            Explore project <span><ArrowUpRight size={18} /></span>
           </a>
         </div>
       </article>
@@ -68,17 +53,25 @@ function ProjectCard({ project, index }) {
 }
 
 export default function Projects({ projects }) {
+  const orderedProjects = [...projects].sort((a, b) => {
+    const featured = ["Spendwise", "Component Atlas"];
+    const rank = (project) => featured.includes(project.title) ? featured.indexOf(project.title) : featured.length;
+    return rank(a) - rank(b);
+  });
   return (
     <section id="projects" className="section-band projects-band">
       <div className="page-shell section projects-section">
-        <Reveal className="section-heading split-heading">
-          <h2>Selected work</h2>
-          <p className="section-note">Three recent systems and interfaces</p>
+        <Reveal className="work-heading">
+          <div>
+            <p className="work-eyebrow">A few things I’ve built</p>
+            <h2>Selected work<span>.</span></h2>
+          </div>
+          <p className="work-heading-note">From everyday problems<br />to thoughtful digital products.</p>
         </Reveal>
 
-        <div className="project-list">
-          {projects.map((project, index) => (
-            <ProjectCard key={project.title} project={project} index={index} />
+        <div className="work-list">
+          {orderedProjects.map((project, index) => (
+            <ProjectShowcase key={project.title} project={project} index={index} total={projects.length} />
           ))}
         </div>
       </div>
